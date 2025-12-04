@@ -1,0 +1,15 @@
+{
+  "name": "grimdark-pixel-art-transform",
+  "version": "1.0.0",
+  "description": "Transform pixel art tilesets into grimdark aesthetic",
+  "main": "grimdark-transform.js",
+  "scripts": {
+    "transform": "node grimdark-transform.js"
+  },
+  "keywords": ["pixel-art", "grimdark", "tileset", "image-processing"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.0"
+  }
+}
